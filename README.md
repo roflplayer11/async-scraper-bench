@@ -4,7 +4,7 @@ Benchmark of synchronous vs asynchronous fetching of 20 web pages in Python.
 
 ## Results
 
-Each request hits `httpbin.org/delay/1`, which responds after a 1-second delay.
+Each request hits `postman-echo.com/delay/1`, which responds after a 1-second delay.
 
 | Method | Time |
 |---|---|
